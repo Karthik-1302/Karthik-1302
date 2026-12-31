@@ -1,21 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Karthik Vikash (@Karthik-1302) GitHub profile banner">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070d14"/>
-      <stop offset="55%" stop-color="#0a131f"/>
-      <stop offset="100%" stop-color="#08111a"/>
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="50%" stop-color="#0e1528"/>
+      <stop offset="100%" stop-color="#09131e"/>
     </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a3e635"/>
-      <stop offset="55%" stop-color="#14b8a6"/>
-      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#162233" stroke-width="0.8"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1b2640" stroke-width="0.8"/>
     </pattern>
-    <radialGradient id="glowLeft" cx="22%" cy="45%" r="45%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#081018" stop-opacity="0"/>
+    <radialGradient id="glowViolet" cx="16%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#090d1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="55%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#090d1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="88%" cy="22%" r="40%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#090d1a" stop-opacity="0"/>
     </radialGradient>
     <style>
       @keyframes pulseDot {
@@ -31,59 +45,71 @@
 
   <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
   <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#glowLeft)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#glowViolet)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#glowCyan)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#glowPink)"/>
 
-  <!-- Frame and corners -->
-  <rect x="10" y="10" width="1180" height="300" rx="10" fill="none" stroke="#1e2d3d" stroke-width="1"/>
-  <path d="M 10 34 L 10 14 Q 10 10 14 10 L 34 10" fill="none" stroke="#a3e635" stroke-width="2"/>
-  <path d="M 1166 10 L 1186 10 Q 1190 10 1190 14 L 1190 34" fill="none" stroke="#14b8a6" stroke-width="2"/>
-  <path d="M 10 286 L 10 306 Q 10 310 14 310 L 34 310" fill="none" stroke="#14b8a6" stroke-width="2"/>
-  <path d="M 1166 310 L 1186 310 Q 1190 310 1190 306 L 1190 286" fill="none" stroke="#a3e635" stroke-width="2"/>
+  <!-- Top color strip + border -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#frameGrad)"/>
+  <rect x="10" y="12" width="1180" height="298" rx="10" fill="none" stroke="#263554" stroke-width="1.1"/>
+  <path d="M 10 36 L 10 16 Q 10 12 14 12 L 34 12" fill="none" stroke="#a78bfa" stroke-width="2.2"/>
+  <path d="M 1166 12 L 1186 12 Q 1190 12 1190 16 L 1190 36" fill="none" stroke="#f472b6" stroke-width="2.2"/>
+  <path d="M 10 286 L 10 306 Q 10 310 14 310 L 34 310" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+  <path d="M 1166 310 L 1186 310 Q 1190 310 1190 306 L 1190 286" fill="none" stroke="#34d399" stroke-width="2.2"/>
 
-  <!-- Left intro -->
-  <rect x="56" y="56" width="154" height="28" rx="14" fill="#0d1a26" stroke="#253b4d" stroke-width="1"/>
-  <circle cx="74" cy="70" r="4.5" fill="#a3e635" class="pulse"/>
-  <text x="88" y="74.5" fill="#e2e8f0" font-size="13" font-weight="600" class="mono">@Karthik-1302</text>
+  <!-- Pills -->
+  <rect x="56" y="54" width="154" height="28" rx="14" fill="#151c33" stroke="#8b5cf6" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="74" cy="68" r="4.5" fill="#34d399" class="pulse"/>
+  <text x="88" y="72.5" fill="#f1f5f9" font-size="13" font-weight="600" class="mono">@Karthik-1302</text>
 
-  <rect x="220" y="56" width="166" height="28" rx="14" fill="#0d1a26" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="236" y="74.5" fill="#5eead4" font-size="12" font-weight="600" class="mono">Learning Phase</text>
+  <rect x="220" y="54" width="144" height="28" rx="14" fill="#112233" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.2"/>
+  <text x="236" y="72.5" fill="#7dd3fc" font-size="12" font-weight="600" class="mono">Learning Phase</text>
 
-  <text x="56" y="142" fill="#f8fafc" font-size="48" class="title">KARTHIK VIKASH</text>
-  <text x="56" y="176" fill="#94a3b8" font-size="17" font-weight="500" class="sans">Learning Java Backend Development  ·  Aiming for Backend Dev → Software Engineer</text>
+  <rect x="374" y="54" width="118" height="28" rx="14" fill="#291426" stroke="#f472b6" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="392" y="72.5" fill="#f9a8d4" font-size="12" font-weight="600" class="mono">Bihar, India</text>
 
-  <rect x="56" y="196" width="380" height="2" fill="url(#accentLine)"/>
+  <!-- Main Title -->
+  <text x="56" y="142" fill="url(#nameGrad)" font-size="48" class="title">KARTHIK VIKASH</text>
+  <text x="56" y="176" fill="#cbd5e1" font-size="17" font-weight="500" class="sans">Learning Java Backend Development  ·  Backend Dev → Software Engineer</text>
 
-  <text x="56" y="232" fill="#64748b" font-size="13" class="mono">Path: </text>
-  <text x="104" y="232" fill="#a3e635" font-size="13" font-weight="600" class="mono">Java</text>
-  <text x="142" y="232" fill="#475569" font-size="13" class="mono"> → </text>
-  <text x="168" y="232" fill="#5eead4" font-size="13" font-weight="600" class="mono">SQL (with backend)</text>
-  <text x="320" y="232" fill="#475569" font-size="13" class="mono"> → </text>
-  <text x="346" y="232" fill="#cbd5e1" font-size="13" class="mono">Web languages</text>
-  <text x="456" y="232" fill="#475569" font-size="13" class="mono"> → </text>
-  <text x="482" y="232" fill="#cbd5e1" font-size="13" class="mono">Python</text>
+  <rect x="56" y="196" width="440" height="2.5" rx="1.25" fill="url(#frameGrad)"/>
 
-  <text x="56" y="264" fill="#64748b" font-size="12.5" class="mono">India  ·  Building real projects while learning the fundamentals</text>
+  <!-- Path -->
+  <text x="56" y="232" fill="#94a3b8" font-size="13" class="mono">Path: </text>
+  <text x="104" y="232" fill="#fbbf24" font-size="13" font-weight="700" class="mono">Java</text>
+  <text x="142" y="232" fill="#64748b" font-size="13" class="mono"> → </text>
+  <text x="168" y="232" fill="#38bdf8" font-size="13" font-weight="700" class="mono">SQL (with backend)</text>
+  <text x="320" y="232" fill="#64748b" font-size="13" class="mono"> → </text>
+  <text x="346" y="232" fill="#c084fc" font-size="13" font-weight="700" class="mono">Web languages</text>
+  <text x="456" y="232" fill="#64748b" font-size="13" class="mono"> → </text>
+  <text x="482" y="232" fill="#34d399" font-size="13" font-weight="700" class="mono">Python</text>
+
+  <text x="56" y="264" fill="#94a3b8" font-size="12.5" class="mono">Building real apps alongside learning core backend fundamentals</text>
 
   <!-- Right summary card -->
-  <g transform="translate(716, 52)">
-    <rect width="428" height="216" rx="10" fill="#0b1521" fill-opacity="0.92" stroke="#223548" stroke-width="1.2"/>
-    <text x="20" y="28" fill="#64748b" font-size="11.5" font-weight="600" class="mono">currently.json</text>
-    <line x1="20" y1="40" x2="408" y2="40" stroke="#192838" stroke-width="1"/>
+  <g transform="translate(712, 50)">
+    <rect width="432" height="220" rx="10" fill="#0d1426" fill-opacity="0.94" stroke="#2c3e63" stroke-width="1.3"/>
+    <rect x="0" y="0" width="432" height="3" rx="1.5" fill="url(#frameGrad)"/>
+    <circle cx="22" cy="24" r="4.5" fill="#f472b6"/>
+    <circle cx="38" cy="24" r="4.5" fill="#fbbf24"/>
+    <circle cx="54" cy="24" r="4.5" fill="#34d399"/>
+    <text x="72" y="28" fill="#94a3b8" font-size="11.5" font-weight="600" class="mono">currently.json</text>
+    <line x1="20" y1="42" x2="412" y2="42" stroke="#1e2b45" stroke-width="1"/>
 
-    <text x="20" y="70" fill="#64748b" font-size="12.5" class="mono">learning:</text>
-    <text x="110" y="70" fill="#a3e635" font-size="12.5" font-weight="600" class="mono">"Java &amp; Spring Boot"</text>
+    <text x="20" y="72" fill="#a78bfa" font-size="12.5" class="mono">learning:</text>
+    <text x="112" y="72" fill="#fbbf24" font-size="12.5" font-weight="600" class="mono">"Java &amp; Spring Boot"</text>
 
-    <text x="20" y="102" fill="#64748b" font-size="12.5" class="mono">next_up:</text>
-    <text x="110" y="102" fill="#5eead4" font-size="12.5" class="mono">"SQL · Web · Python"</text>
+    <text x="20" y="104" fill="#a78bfa" font-size="12.5" class="mono">next_up:</text>
+    <text x="112" y="104" fill="#38bdf8" font-size="12.5" font-weight="600" class="mono">"SQL · Web · Python"</text>
 
-    <text x="20" y="134" fill="#64748b" font-size="12.5" class="mono">building:</text>
-    <text x="110" y="134" fill="#e2e8f0" font-size="12.5" class="mono">"Ultron (Local AI)"</text>
+    <text x="20" y="136" fill="#a78bfa" font-size="12.5" class="mono">building:</text>
+    <text x="112" y="136" fill="#f472b6" font-size="12.5" font-weight="600" class="mono">"Ultron (7 Cloud LLMs)"</text>
 
-    <text x="20" y="166" fill="#64748b" font-size="12.5" class="mono">shipped:</text>
-    <text x="110" y="166" fill="#cbd5e1" font-size="12.5" class="mono">"Command Centre, Verma"</text>
+    <text x="20" y="168" fill="#a78bfa" font-size="12.5" class="mono">shipped:</text>
+    <text x="112" y="168" fill="#34d399" font-size="12.5" font-weight="600" class="mono">"Command Centre, Verma"</text>
 
-    <line x1="20" y1="184" x2="408" y2="184" stroke="#192838" stroke-width="1"/>
-    <circle cx="26" cy="200" r="3.5" fill="#a3e635" class="pulse"/>
-    <text x="38" y="204" fill="#94a3b8" font-size="11.5" class="mono">Open to feedback, ideas &amp; learning together</text>
+    <line x1="20" y1="186" x2="412" y2="186" stroke="#1e2b45" stroke-width="1"/>
+    <circle cx="26" cy="202" r="3.5" fill="#34d399" class="pulse"/>
+    <text x="38" y="206" fill="#cbd5e1" font-size="11.5" class="mono">Open to feedback, ideas &amp; learning together</text>
   </g>
 </svg>

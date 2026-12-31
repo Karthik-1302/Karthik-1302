@@ -1,7 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="1200" height="245" role="img" aria-label="Tech stack flow across my projects">
   <defs>
+    <linearGradient id="topoTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#34d399"/>
+      <stop offset="70%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
     <pattern id="topoGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#131e2c" stroke-width="0.8"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#162038" stroke-width="0.8"/>
     </pattern>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; }
@@ -9,56 +15,58 @@
     </style>
   </defs>
 
-  <rect width="1200" height="245" rx="12" fill="#081018" stroke="#1e2d3d" stroke-width="1.2"/>
+  <rect width="1200" height="245" rx="12" fill="#090e1c" stroke="#263554" stroke-width="1.2"/>
   <rect width="1200" height="245" rx="12" fill="url(#topoGrid)"/>
-  <path d="M 0 22 L 0 6 Q 0 0 6 0 L 22 0" fill="none" stroke="#a3e635" stroke-width="2"/>
-  <path d="M 1178 245 L 1194 245 Q 1200 245 1200 239 L 1200 223" fill="none" stroke="#14b8a6" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#topoTop)"/>
 
-  <rect x="28" y="20" width="28" height="3" rx="1.5" fill="#a3e635"/>
-  <text x="28" y="44" fill="#5eead4" font-size="12" font-weight="600" class="mono">How My Projects Connect</text>
+  <text x="28" y="42" fill="#e2e8f0" font-size="12.5" font-weight="700" class="mono">How My Projects Connect</text>
 
-  <g transform="translate(28, 70)">
-    <rect width="248" height="142" rx="10" fill="#0b1521" stroke="#14b8a6" stroke-width="1.5"/>
-    <text x="18" y="28" fill="#5eead4" font-size="11" font-weight="700" class="mono">01 · FRONTEND</text>
+  <!-- Frontend: Cyan -->
+  <g transform="translate(28, 66)">
+    <rect width="248" height="146" rx="10" fill="#0c192b" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="18" y="28" fill="#7dd3fc" font-size="11" font-weight="700" class="mono">01 · FRONTEND</text>
     <text x="18" y="56" fill="#f8fafc" font-size="16" font-weight="700" class="sans">UI &amp; Browser Apps</text>
-    <text x="18" y="82" fill="#94a3b8" font-size="12" class="mono">• React 18 / Next.js 16</text>
-    <text x="18" y="102" fill="#94a3b8" font-size="12" class="mono">• HTML5 · CSS3 · ES6+</text>
-    <text x="18" y="122" fill="#94a3b8" font-size="12" class="mono">• Hosted on Vercel</text>
+    <text x="18" y="84" fill="#bae6fd" font-size="12" class="mono">• React 18 / Next.js 16</text>
+    <text x="18" y="104" fill="#cbd5e1" font-size="12" class="mono">• HTML5 · CSS3 · ES6+</text>
+    <text x="18" y="124" fill="#cbd5e1" font-size="12" class="mono">• Hosted on Vercel</text>
   </g>
 
-  <line x1="282" y1="141" x2="318" y2="141" stroke="#14b8a6" stroke-width="2"/>
-  <polygon points="318,136 328,141 318,146" fill="#14b8a6"/>
+  <line x1="282" y1="139" x2="318" y2="139" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="318,134 328,139 318,144" fill="#34d399"/>
 
-  <g transform="translate(332, 70)">
-    <rect width="256" height="142" rx="10" fill="#0b1521" stroke="#a3e635" stroke-width="1.5"/>
-    <text x="18" y="28" fill="#a3e635" font-size="11" font-weight="700" class="mono">02 · BACKEND</text>
+  <!-- Backend: Emerald/Lime -->
+  <g transform="translate(332, 66)">
+    <rect width="256" height="146" rx="10" fill="#0c1c1a" stroke="#34d399" stroke-width="1.6"/>
+    <text x="18" y="28" fill="#6ee7b7" font-size="11" font-weight="700" class="mono">02 · BACKEND</text>
     <text x="18" y="56" fill="#f8fafc" font-size="16" font-weight="700" class="sans">APIs &amp; Auth</text>
-    <text x="18" y="82" fill="#94a3b8" font-size="12" class="mono">• Java 21 / Spring Boot 3</text>
-    <text x="18" y="102" fill="#94a3b8" font-size="12" class="mono">• Node.js / Express 5 (TS)</text>
-    <text x="18" y="122" fill="#94a3b8" font-size="12" class="mono">• Docker · Render · Back4App</text>
+    <text x="18" y="84" fill="#a7f3d0" font-size="12" class="mono">• Java 21 / Spring Boot 3</text>
+    <text x="18" y="104" fill="#cbd5e1" font-size="12" class="mono">• Node.js / Express 5 (TS)</text>
+    <text x="18" y="124" fill="#cbd5e1" font-size="12" class="mono">• Docker · Render · Back4App</text>
   </g>
 
-  <line x1="594" y1="141" x2="630" y2="141" stroke="#a3e635" stroke-width="2"/>
-  <polygon points="630,136 640,141 630,146" fill="#a3e635"/>
+  <line x1="594" y1="139" x2="630" y2="139" stroke="#34d399" stroke-width="2"/>
+  <polygon points="630,134 640,139 630,144" fill="#a78bfa"/>
 
-  <g transform="translate(644, 70)">
-    <rect width="248" height="142" rx="10" fill="#0b1521" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.4"/>
-    <text x="18" y="28" fill="#38bdf8" font-size="11" font-weight="700" class="mono">03 · CLOUD AI &amp; EMAIL</text>
+  <!-- Cloud AI: Violet/Pink -->
+  <g transform="translate(644, 66)">
+    <rect width="248" height="146" rx="10" fill="#18122b" stroke="#a78bfa" stroke-width="1.6"/>
+    <text x="18" y="28" fill="#c4b5fd" font-size="11" font-weight="700" class="mono">03 · CLOUD AI &amp; EMAIL</text>
     <text x="18" y="56" fill="#f8fafc" font-size="16" font-weight="700" class="sans">Ultron Router &amp; OTPs</text>
-    <text x="18" y="82" fill="#94a3b8" font-size="12" class="mono">• Groq, Gemini, OpenRouter</text>
-    <text x="18" y="102" fill="#94a3b8" font-size="12" class="mono">• Cohere, CF, SambaNova, NV</text>
-    <text x="18" y="122" fill="#94a3b8" font-size="12" class="mono">• Edge-TTS · Resend 2FA</text>
+    <text x="18" y="84" fill="#f9a8d4" font-size="12" class="mono">• Groq, Gemini, OpenRouter</text>
+    <text x="18" y="104" fill="#cbd5e1" font-size="12" class="mono">• Cohere, CF, SambaNova, NV</text>
+    <text x="18" y="124" fill="#cbd5e1" font-size="12" class="mono">• Edge-TTS · Resend 2FA</text>
   </g>
 
-  <line x1="898" y1="141" x2="934" y2="141" stroke="#38bdf8" stroke-width="2"/>
-  <polygon points="934,136 944,141 934,146" fill="#38bdf8"/>
+  <line x1="898" y1="139" x2="934" y2="139" stroke="#a78bfa" stroke-width="2"/>
+  <polygon points="934,134 944,139 934,144" fill="#fbbf24"/>
 
-  <g transform="translate(948, 70)">
-    <rect width="224" height="142" rx="10" fill="#0b1521" stroke="#294057" stroke-width="1.4"/>
-    <text x="18" y="28" fill="#cbd5e1" font-size="11" font-weight="700" class="mono">04 · STORAGE</text>
+  <!-- Storage: Amber -->
+  <g transform="translate(948, 66)">
+    <rect width="224" height="146" rx="10" fill="#1b160d" stroke="#fbbf24" stroke-width="1.6"/>
+    <text x="18" y="28" fill="#fcd34d" font-size="11" font-weight="700" class="mono">04 · STORAGE</text>
     <text x="18" y="56" fill="#f8fafc" font-size="16" font-weight="700" class="sans">Databases &amp; Files</text>
-    <text x="18" y="82" fill="#94a3b8" font-size="12" class="mono">• PostgreSQL / H2</text>
-    <text x="18" y="102" fill="#94a3b8" font-size="12" class="mono">• MongoDB &amp; Supabase</text>
-    <text x="18" y="122" fill="#94a3b8" font-size="12" class="mono">• Cloudinary Media</text>
+    <text x="18" y="84" fill="#fde68a" font-size="12" class="mono">• PostgreSQL / H2</text>
+    <text x="18" y="104" fill="#cbd5e1" font-size="12" class="mono">• MongoDB &amp; Supabase</text>
+    <text x="18" y="124" fill="#cbd5e1" font-size="12" class="mono">• Cloudinary Media</text>
   </g>
 </svg>

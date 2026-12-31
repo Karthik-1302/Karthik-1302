@@ -4,7 +4,22 @@
 
 <br/>
 
+<div align="center">
+
+![Learner](https://img.shields.io/badge/Phase-Learner-fbbf24?style=for-the-badge&labelColor=0d1426)
+![Focus](https://img.shields.io/badge/Focus-Java_Backend-38bdf8?style=for-the-badge&labelColor=0d1426)
+![Goal](https://img.shields.io/badge/Goal-Backend_Dev_%E2%86%92_SWE-a78bfa?style=for-the-badge&labelColor=0d1426)
+![Location](https://img.shields.io/badge/Bihar-India-f472b6?style=for-the-badge&labelColor=0d1426)
+
+</div>
+
+---
+
 ## About Me
+
+Hey, I'm **Karthik**. I'm in my learning phase, focusing on **Java backend development** to become a **Backend Developer** and then a **Software Engineer**.
+
+I learn best by actually building things. Alongside studying core Java and SQL, I've been shipping full-stack apps and experimenting with AI tools to see how real systems work end to end.
 
 ```json
 {
@@ -14,13 +29,9 @@
   "goal": "Backend Developer -> Software Engineer",
   "learning_now": "Java Backend Development",
   "roadmap": ["Java", "SQL (with backend)", "Web languages", "Python"],
-  "based_in": "India"
+  "based_in": "Bihar, India"
 }
 ```
-
-Hey, I'm Karthik. I'm currently in my learning phase, focusing on **Java backend development** with the goal of becoming a **Backend Developer** and then a **Software Engineer**.
-
-I learn best by actually building things. Alongside studying core Java and SQL, I've been shipping full-stack apps and experimenting with AI tools to see how real systems work end to end.
 
 ---
 
@@ -77,6 +88,43 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 
 ---
 
+## Tech Stack
+
+<div align="center">
+
+**Backend & Databases**
+
+![Java](https://img.shields.io/badge/Java_21-fbbf24?style=for-the-badge&logo=openjdk&logoColor=0d1426)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-34d399?style=for-the-badge&logo=springboot&logoColor=0d1426)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-38bdf8?style=for-the-badge&logo=postgresql&logoColor=0d1426)
+![Node.js](https://img.shields.io/badge/Node.js-34d399?style=for-the-badge&logo=nodedotjs&logoColor=0d1426)
+![Express](https://img.shields.io/badge/Express_5-a78bfa?style=for-the-badge&logo=express&logoColor=0d1426)
+![MongoDB](https://img.shields.io/badge/MongoDB-10b981?style=for-the-badge&logo=mongodb&logoColor=0d1426)
+![Supabase](https://img.shields.io/badge/Supabase-34d399?style=for-the-badge&logo=supabase&logoColor=0d1426)
+
+**Frontend & Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-38bdf8?style=for-the-badge&logo=typescript&logoColor=0d1426)
+![JavaScript](https://img.shields.io/badge/JavaScript-fbbf24?style=for-the-badge&logo=javascript&logoColor=0d1426)
+![React](https://img.shields.io/badge/React-67e8f9?style=for-the-badge&logo=react&logoColor=0d1426)
+![Next.js](https://img.shields.io/badge/Next.js_16-a78bfa?style=for-the-badge&logo=nextdotjs&logoColor=0d1426)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=0d1426)
+![HTML5](https://img.shields.io/badge/HTML5-f472b6?style=for-the-badge&logo=html5&logoColor=0d1426)
+![CSS3](https://img.shields.io/badge/CSS3-60a5fa?style=for-the-badge&logo=css3&logoColor=0d1426)
+
+**Tools & Cloud**
+
+![Docker](https://img.shields.io/badge/Docker-38bdf8?style=for-the-badge&logo=docker&logoColor=0d1426)
+![Git](https://img.shields.io/badge/Git-f472b6?style=for-the-badge&logo=git&logoColor=0d1426)
+![Vercel](https://img.shields.io/badge/Vercel-a78bfa?style=for-the-badge&logo=vercel&logoColor=0d1426)
+![Render](https://img.shields.io/badge/Render-34d399?style=for-the-badge&logo=render&logoColor=0d1426)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-60a5fa?style=for-the-badge&logo=cloudinary&logoColor=0d1426)
+![Python](https://img.shields.io/badge/Python_(Next)-fbbf24?style=for-the-badge&logo=python&logoColor=0d1426)
+
+</div>
+
+---
+
 ## How Everything Connects
 
 <div align="center">
@@ -107,11 +155,11 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-karthik--vikash-a3e635?style=for-the-badge&logo=vercel&logoColor=081018&labelColor=081018)](https://portfolio-karthik-vikash.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Karthik--1302-14b8a6?style=for-the-badge&logo=github&logoColor=white&labelColor=081018)](https://github.com/Karthik-1302)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikash_Kumar-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=081018)](https://www.linkedin.com/in/vikash-kumar-902baa339/)
-[![Email](https://img.shields.io/badge/Email-karthikvikash02-e2e8f0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=081018)](mailto:karthikvikash02@email.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Karthik-1302&color=14b8a6&style=for-the-badge&label=VIEWS&labelColor=081018)
+[![Portfolio](https://img.shields.io/badge/Portfolio-karthik--vikash-a78bfa?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1426)](https://portfolio-karthik-vikash.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Karthik--1302-34d399?style=for-the-badge&logo=github&logoColor=0d1426&labelColor=0d1426)](https://github.com/Karthik-1302)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikash_Kumar-38bdf8?style=for-the-badge&logo=linkedin&logoColor=0d1426&labelColor=0d1426)](https://www.linkedin.com/in/vikash-kumar-902baa339/)
+[![Email](https://img.shields.io/badge/Email-karthikvikash02@gmail.com-f472b6?style=for-the-badge&logo=gmail&logoColor=0d1426&labelColor=0d1426)](mailto:karthikvikash02@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=Karthik-1302&color=fbbf24&style=for-the-badge&label=VIEWS&labelColor=0d1426)
 
 <br/>
 

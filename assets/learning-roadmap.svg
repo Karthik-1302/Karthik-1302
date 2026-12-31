@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-label="My Learning Path: Java, SQL, Web languages, Python">
   <defs>
     <linearGradient id="roadBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#081018"/>
-      <stop offset="100%" stop-color="#0b1522"/>
+      <stop offset="0%" stop-color="#090e1c"/>
+      <stop offset="100%" stop-color="#0e162a"/>
     </linearGradient>
-    <linearGradient id="activeBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a3e635"/>
-      <stop offset="100%" stop-color="#14b8a6"/>
+    <linearGradient id="roadHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; }
@@ -14,56 +16,57 @@
     </style>
   </defs>
 
-  <rect width="1200" height="205" rx="12" fill="url(#roadBg)" stroke="#1e2d3d" stroke-width="1.2"/>
-  <text x="28" y="34" fill="#94a3b8" font-size="12" font-weight="600" class="mono">My Roadmap  ·  Backend Developer → Software Engineer</text>
-  <text x="1030" y="34" fill="#a3e635" font-size="11.5" font-weight="600" class="mono">Step 1 in progress</text>
+  <rect width="1200" height="205" rx="12" fill="url(#roadBg)" stroke="#263554" stroke-width="1.2"/>
+  <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#roadHead)"/>
+  <text x="28" y="34" fill="#cbd5e1" font-size="12" font-weight="600" class="mono">My Roadmap  ·  Backend Developer → Software Engineer</text>
+  <text x="1030" y="34" fill="#fbbf24" font-size="11.5" font-weight="600" class="mono">Step 1 in progress</text>
 
-  <!-- Step 1 -->
+  <!-- Step 1: Amber -->
   <g transform="translate(28, 54)">
-    <rect width="252" height="124" rx="10" fill="#0d1926" stroke="url(#activeBorder)" stroke-width="1.8"/>
-    <rect x="14" y="14" width="76" height="20" rx="10" fill="#1a2e1a" stroke="#a3e635" stroke-opacity="0.6" stroke-width="1"/>
-    <text x="25" y="28" fill="#a3e635" font-size="10.5" font-weight="700" class="mono">01 · NOW</text>
-    <text x="14" y="58" fill="#f8fafc" font-size="17" font-weight="700" class="sans">Java Backend</text>
-    <text x="14" y="80" fill="#94a3b8" font-size="12.5" class="sans">Core Java, OOP, Spring Boot,</text>
-    <text x="14" y="98" fill="#94a3b8" font-size="12.5" class="sans">REST APIs &amp; auth basics</text>
+    <rect width="252" height="124" rx="10" fill="#17130d" stroke="#f59e0b" stroke-width="1.8"/>
+    <rect x="14" y="14" width="76" height="20" rx="10" fill="#2e2108" stroke="#fbbf24" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="25" y="28" fill="#fbbf24" font-size="10.5" font-weight="700" class="mono">01 · NOW</text>
+    <text x="14" y="58" fill="#fef3c7" font-size="17" font-weight="700" class="sans">Java Backend</text>
+    <text x="14" y="80" fill="#cbd5e1" font-size="12.5" class="sans">Core Java, OOP, Spring Boot,</text>
+    <text x="14" y="98" fill="#cbd5e1" font-size="12.5" class="sans">REST APIs &amp; auth basics</text>
   </g>
 
-  <line x1="286" y1="116" x2="318" y2="116" stroke="#a3e635" stroke-width="2"/>
-  <polygon points="318,111 328,116 318,121" fill="#a3e635"/>
+  <line x1="286" y1="116" x2="318" y2="116" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="318,111 328,116 318,121" fill="#38bdf8"/>
 
-  <!-- Step 2 -->
+  <!-- Step 2: Cyan -->
   <g transform="translate(332, 54)">
-    <rect width="252" height="124" rx="10" fill="#0b1521" stroke="#14b8a6" stroke-opacity="0.65" stroke-width="1.4"/>
-    <rect x="14" y="14" width="110" height="20" rx="10" fill="#0f292a" stroke="#14b8a6" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="24" y="28" fill="#5eead4" font-size="10.5" font-weight="700" class="mono">02 · WITH JAVA</text>
-    <text x="14" y="58" fill="#f8fafc" font-size="17" font-weight="700" class="sans">SQL &amp; Databases</text>
-    <text x="14" y="80" fill="#94a3b8" font-size="12.5" class="sans">PostgreSQL, table design,</text>
-    <text x="14" y="98" fill="#94a3b8" font-size="12.5" class="sans">JPA / Hibernate &amp; queries</text>
+    <rect width="252" height="124" rx="10" fill="#0d1929" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.5"/>
+    <rect x="14" y="14" width="110" height="20" rx="10" fill="#0c263b" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="24" y="28" fill="#7dd3fc" font-size="10.5" font-weight="700" class="mono">02 · WITH JAVA</text>
+    <text x="14" y="58" fill="#e0f2fe" font-size="17" font-weight="700" class="sans">SQL &amp; Databases</text>
+    <text x="14" y="80" fill="#cbd5e1" font-size="12.5" class="sans">PostgreSQL, table design,</text>
+    <text x="14" y="98" fill="#cbd5e1" font-size="12.5" class="sans">JPA / Hibernate &amp; queries</text>
   </g>
 
-  <line x1="590" y1="116" x2="622" y2="116" stroke="#14b8a6" stroke-width="1.8" stroke-dasharray="4 3"/>
-  <polygon points="622,111 632,116 622,121" fill="#14b8a6"/>
+  <line x1="590" y1="116" x2="622" y2="116" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="622,111 632,116 622,121" fill="#a78bfa"/>
 
-  <!-- Step 3 -->
+  <!-- Step 3: Violet/Pink -->
   <g transform="translate(636, 54)">
-    <rect width="252" height="124" rx="10" fill="#0a121c" stroke="#243547" stroke-width="1.2"/>
-    <rect x="14" y="14" width="84" height="20" rx="10" fill="#131f2e" stroke="#334155" stroke-width="1"/>
-    <text x="25" y="28" fill="#94a3b8" font-size="10.5" font-weight="700" class="mono">03 · NEXT</text>
-    <text x="14" y="58" fill="#e2e8f0" font-size="17" font-weight="700" class="sans">Web Languages</text>
-    <text x="14" y="80" fill="#64748b" font-size="12.5" class="sans">HTML, CSS, JavaScript,</text>
-    <text x="14" y="98" fill="#64748b" font-size="12.5" class="sans">TypeScript &amp; React / Next.js</text>
+    <rect width="252" height="124" rx="10" fill="#171229" stroke="#a78bfa" stroke-opacity="0.8" stroke-width="1.4"/>
+    <rect x="14" y="14" width="84" height="20" rx="10" fill="#241942" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="25" y="28" fill="#c4b5fd" font-size="10.5" font-weight="700" class="mono">03 · NEXT</text>
+    <text x="14" y="58" fill="#ede9fe" font-size="17" font-weight="700" class="sans">Web Languages</text>
+    <text x="14" y="80" fill="#cbd5e1" font-size="12.5" class="sans">HTML, CSS, JavaScript,</text>
+    <text x="14" y="98" fill="#cbd5e1" font-size="12.5" class="sans">TypeScript &amp; React / Next.js</text>
   </g>
 
-  <line x1="894" y1="116" x2="926" y2="116" stroke="#334155" stroke-width="1.8" stroke-dasharray="4 3"/>
-  <polygon points="926,111 936,116 926,121" fill="#475569"/>
+  <line x1="894" y1="116" x2="926" y2="116" stroke="#a78bfa" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="926,111 936,116 926,121" fill="#34d399"/>
 
-  <!-- Step 4 -->
+  <!-- Step 4: Emerald -->
   <g transform="translate(940, 54)">
-    <rect width="232" height="124" rx="10" fill="#0a121c" stroke="#243547" stroke-width="1.2"/>
-    <rect x="14" y="14" width="88" height="20" rx="10" fill="#131f2e" stroke="#334155" stroke-width="1"/>
-    <text x="24" y="28" fill="#94a3b8" font-size="10.5" font-weight="700" class="mono">04 · LATER</text>
-    <text x="14" y="58" fill="#e2e8f0" font-size="17" font-weight="700" class="sans">Python</text>
-    <text x="14" y="80" fill="#64748b" font-size="12.5" class="sans">Scripting, backend tools,</text>
-    <text x="14" y="98" fill="#64748b" font-size="12.5" class="sans">automation &amp; AI workflows</text>
+    <rect width="232" height="124" rx="10" fill="#0d1e1c" stroke="#34d399" stroke-opacity="0.75" stroke-width="1.4"/>
+    <rect x="14" y="14" width="88" height="20" rx="10" fill="#0d2e24" stroke="#34d399" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="24" y="28" fill="#6ee7b7" font-size="10.5" font-weight="700" class="mono">04 · LATER</text>
+    <text x="14" y="58" fill="#d1fae5" font-size="17" font-weight="700" class="sans">Python</text>
+    <text x="14" y="80" fill="#cbd5e1" font-size="12.5" class="sans">Scripting, backend tools,</text>
+    <text x="14" y="98" fill="#cbd5e1" font-size="12.5" class="sans">automation &amp; AI workflows</text>
   </g>
 </svg>
