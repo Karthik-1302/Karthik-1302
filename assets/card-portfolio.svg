@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 225" width="580" height="225" role="img" aria-label="Personal Portfolio Website (Live)">
+  <defs>
+    <linearGradient id="pTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a3e635"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+    </style>
+  </defs>
+  <rect width="580" height="225" rx="12" fill="#09121c" stroke="#1e2d3d" stroke-width="1.3"/>
+  <rect x="0" y="0" width="580" height="3" rx="1.5" fill="url(#pTop)"/>
+
+  <path d="M 10 26 L 10 12 L 24 12" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 556 213 L 570 213 L 570 199" fill="none" stroke="#a3e635" stroke-width="1.5"/>
+
+  <text x="24" y="42" fill="#f8fafc" font-size="19" font-weight="700" class="sans">Portfolio</text>
+  <text x="112" y="41" fill="#64748b" font-size="12.5" class="mono">· Personal Site</text>
+
+  <rect x="450" y="23" width="106" height="24" rx="12" fill="#132613" stroke="#a3e635" stroke-opacity="0.7" stroke-width="1"/>
+  <circle cx="464" cy="35" r="3.5" fill="#a3e635"/>
+  <text x="475" y="39" fill="#a3e635" font-size="10.5" font-weight="700" class="mono">Live Site</text>
+
+  <text x="24" y="78" fill="#cbd5e1" font-size="13.5" class="sans">My personal portfolio featuring an in-page API</text>
+  <text x="24" y="99" fill="#cbd5e1" font-size="13.5" class="sans">tester connected to my Spring Boot endpoints on</text>
+  <text x="24" y="120" fill="#cbd5e1" font-size="13.5" class="sans">Render, plus a breakdown of how my projects run.</text>
+
+  <g transform="translate(24, 146)">
+    <rect x="0" y="0" width="76" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="38" y="17" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">HTML5</text>
+
+    <rect x="84" y="0" width="72" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="120" y="17" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">CSS3</text>
+
+    <rect x="164" y="0" width="72" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="200" y="17" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">ES6+</text>
+
+    <rect x="244" y="0" width="112" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="300" y="17" text-anchor="middle" fill="#a3e635" font-size="11.5" class="mono">API Tester</text>
+  </g>
+
+  <text x="24" y="203" fill="#5eead4" font-size="11.5" class="mono">Live ↗ portfolio-karthik-vikash.vercel.app</text>
+</svg>

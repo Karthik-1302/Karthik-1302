@@ -1,0 +1,45 @@
+name: Update Telemetry HUD
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - ".github/scripts/generate_telemetry.py"
+      - ".github/workflows/telemetry.yml"
+
+jobs:
+  telemetry:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Karthik-1302
+          TELEMETRY_OUT: assets/telemetry-hud.svg
+        run: python .github/scripts/generate_telemetry.py
+
+      - name: Commit updated telemetry SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry-hud.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh telemetry HUD [skip ci]"
+            git push
+          fi

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Karthik Vikash (@Karthik-1302) GitHub profile banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d14"/>
+      <stop offset="55%" stop-color="#0a131f"/>
+      <stop offset="100%" stop-color="#08111a"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="55%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#162233" stroke-width="0.8"/>
+    </pattern>
+    <radialGradient id="glowLeft" cx="22%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#081018" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; font-weight: 800; letter-spacing: 1px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#glowLeft)"/>
+
+  <!-- Frame and corners -->
+  <rect x="10" y="10" width="1180" height="300" rx="10" fill="none" stroke="#1e2d3d" stroke-width="1"/>
+  <path d="M 10 34 L 10 14 Q 10 10 14 10 L 34 10" fill="none" stroke="#a3e635" stroke-width="2"/>
+  <path d="M 1166 10 L 1186 10 Q 1190 10 1190 14 L 1190 34" fill="none" stroke="#14b8a6" stroke-width="2"/>
+  <path d="M 10 286 L 10 306 Q 10 310 14 310 L 34 310" fill="none" stroke="#14b8a6" stroke-width="2"/>
+  <path d="M 1166 310 L 1186 310 Q 1190 310 1190 306 L 1190 286" fill="none" stroke="#a3e635" stroke-width="2"/>
+
+  <!-- Left intro -->
+  <rect x="56" y="56" width="154" height="28" rx="14" fill="#0d1a26" stroke="#253b4d" stroke-width="1"/>
+  <circle cx="74" cy="70" r="4.5" fill="#a3e635" class="pulse"/>
+  <text x="88" y="74.5" fill="#e2e8f0" font-size="13" font-weight="600" class="mono">@Karthik-1302</text>
+
+  <rect x="220" y="56" width="166" height="28" rx="14" fill="#0d1a26" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="236" y="74.5" fill="#5eead4" font-size="12" font-weight="600" class="mono">Learning Phase</text>
+
+  <text x="56" y="142" fill="#f8fafc" font-size="48" class="title">KARTHIK VIKASH</text>
+  <text x="56" y="176" fill="#94a3b8" font-size="17" font-weight="500" class="sans">Learning Java Backend Development  ·  Aiming for Backend Dev → Software Engineer</text>
+
+  <rect x="56" y="196" width="380" height="2" fill="url(#accentLine)"/>
+
+  <text x="56" y="232" fill="#64748b" font-size="13" class="mono">Path: </text>
+  <text x="104" y="232" fill="#a3e635" font-size="13" font-weight="600" class="mono">Java</text>
+  <text x="142" y="232" fill="#475569" font-size="13" class="mono"> → </text>
+  <text x="168" y="232" fill="#5eead4" font-size="13" font-weight="600" class="mono">SQL (with backend)</text>
+  <text x="320" y="232" fill="#475569" font-size="13" class="mono"> → </text>
+  <text x="346" y="232" fill="#cbd5e1" font-size="13" class="mono">Web languages</text>
+  <text x="456" y="232" fill="#475569" font-size="13" class="mono"> → </text>
+  <text x="482" y="232" fill="#cbd5e1" font-size="13" class="mono">Python</text>
+
+  <text x="56" y="264" fill="#64748b" font-size="12.5" class="mono">India  ·  Building real projects while learning the fundamentals</text>
+
+  <!-- Right summary card -->
+  <g transform="translate(716, 52)">
+    <rect width="428" height="216" rx="10" fill="#0b1521" fill-opacity="0.92" stroke="#223548" stroke-width="1.2"/>
+    <text x="20" y="28" fill="#64748b" font-size="11.5" font-weight="600" class="mono">currently.json</text>
+    <line x1="20" y1="40" x2="408" y2="40" stroke="#192838" stroke-width="1"/>
+
+    <text x="20" y="70" fill="#64748b" font-size="12.5" class="mono">learning:</text>
+    <text x="110" y="70" fill="#a3e635" font-size="12.5" font-weight="600" class="mono">"Java &amp; Spring Boot"</text>
+
+    <text x="20" y="102" fill="#64748b" font-size="12.5" class="mono">next_up:</text>
+    <text x="110" y="102" fill="#5eead4" font-size="12.5" class="mono">"SQL · Web · Python"</text>
+
+    <text x="20" y="134" fill="#64748b" font-size="12.5" class="mono">building:</text>
+    <text x="110" y="134" fill="#e2e8f0" font-size="12.5" class="mono">"Ultron (Local AI)"</text>
+
+    <text x="20" y="166" fill="#64748b" font-size="12.5" class="mono">shipped:</text>
+    <text x="110" y="166" fill="#cbd5e1" font-size="12.5" class="mono">"Command Centre, Verma"</text>
+
+    <line x1="20" y1="184" x2="408" y2="184" stroke="#192838" stroke-width="1"/>
+    <circle cx="26" cy="200" r="3.5" fill="#a3e635" class="pulse"/>
+    <text x="38" y="204" fill="#94a3b8" font-size="11.5" class="mono">Open to feedback, ideas &amp; learning together</text>
+  </g>
+</svg>

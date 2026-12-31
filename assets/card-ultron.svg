@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 225" width="580" height="225" role="img" aria-label="Ultron — Personal AI Assistant (In Progress, Not Deployed)">
+  <defs>
+    <linearGradient id="uTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+    </style>
+  </defs>
+  <rect width="580" height="225" rx="12" fill="#09121c" stroke="#1e2d3d" stroke-width="1.3"/>
+  <rect x="0" y="0" width="580" height="3" rx="1.5" fill="url(#uTop)"/>
+
+  <path d="M 10 26 L 10 12 L 24 12" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <path d="M 556 213 L 570 213 L 570 199" fill="none" stroke="#14b8a6" stroke-width="1.5"/>
+
+  <text x="24" y="42" fill="#f8fafc" font-size="19" font-weight="700" class="sans">Ultron</text>
+  <text x="90" y="41" fill="#64748b" font-size="12.5" class="mono">· Personal AI Assistant</text>
+
+  <rect x="372" y="23" width="184" height="24" rx="12" fill="#231907" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="1"/>
+  <circle cx="386" cy="35" r="3.5" fill="#fbbf24"/>
+  <text x="396" y="39" fill="#fbbf24" font-size="10.5" font-weight="700" class="mono">In Progress · Local</text>
+
+  <text x="24" y="78" fill="#cbd5e1" font-size="13.5" class="sans">Personal AI assistant with 7-provider fallback (Groq,</text>
+  <text x="24" y="99" fill="#cbd5e1" font-size="13.5" class="sans">Gemini, OpenRouter, Cohere, Cloudflare, SambaNova,</text>
+  <text x="24" y="120" fill="#cbd5e1" font-size="13.5" class="sans">NVIDIA NIM), Edge-TTS voice &amp; Windows automation.</text>
+
+  <g transform="translate(24, 146)">
+    <rect x="0" y="0" width="96" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="48" y="17" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">Next.js 16</text>
+
+    <rect x="104" y="0" width="92" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="150" y="17" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">Express 5</text>
+
+    <rect x="204" y="0" width="98" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="253" y="17" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="mono">TypeScript</text>
+
+    <rect x="310" y="0" width="114" height="26" rx="6" fill="#0e1a28" stroke="#26394d"/>
+    <text x="367" y="17" text-anchor="middle" fill="#5eead4" font-size="11.5" class="mono">7 Cloud LLMs</text>
+  </g>
+
+  <text x="24" y="203" fill="#94a3b8" font-size="11.5" class="mono">Currently in working phase — not deployed yet</text>
+</svg>
