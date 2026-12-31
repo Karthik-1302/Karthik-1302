@@ -10,6 +10,7 @@
 ![Focus](https://img.shields.io/badge/Focus-Java_Backend-38bdf8?style=for-the-badge&labelColor=0d1426)
 ![Goal](https://img.shields.io/badge/Goal-Backend_Dev_%E2%86%92_SWE-a78bfa?style=for-the-badge&labelColor=0d1426)
 ![Location](https://img.shields.io/badge/Bihar-India-f472b6?style=for-the-badge&labelColor=0d1426)
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-34d399?style=for-the-badge&logo=vercel&logoColor=0d1426&labelColor=0d1426)](https://portfolio-karthik-vikash.vercel.app)
 
 </div>
 
