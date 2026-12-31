@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Karthik Vikash (@Karthik-1302)" />
+  <img src="./assets/hero-banner.svg?v=2" width="100%" alt="Karthik Vikash (@Karthik-1302)" />
 </div>
 
 <br/>
@@ -38,7 +38,7 @@ I learn best by actually building things. Alongside studying core Java and SQL, 
 ## What I'm Learning
 
 <div align="center">
-  <img src="./assets/learning-roadmap.svg" width="100%" alt="Learning Path: Java, SQL, Web languages, Python" />
+  <img src="./assets/learning-roadmap.svg?v=2" width="100%" alt="Learning Path: Java, SQL, Web languages, Python" />
 </div>
 
 <br/>
@@ -55,11 +55,11 @@ I learn best by actually building things. Alongside studying core Java and SQL, 
 ## Projects
 
 <p align="center">
-  <img src="./assets/card-ultron.svg" width="49%" alt="Ultron — Personal AI Assistant (In Progress, Local Build)" />
-  <a href="https://personal-environment.vercel.app"><img src="./assets/card-command-centre.svg" width="49%" alt="Command Centre — Live Developer App" /></a>
+  <img src="./assets/card-ultron.svg?v=2" width="49%" alt="Ultron — Personal AI Assistant (In Progress, Local Build)" />
+  <a href="https://personal-environment.vercel.app"><img src="./assets/card-command-centre.svg?v=2" width="49%" alt="Command Centre — Live Developer App" /></a>
   <br/>
-  <a href="https://vermaenterprises.vercel.app"><img src="./assets/card-verma.svg" width="49%" alt="Verma Enterprises — Live Client Website" /></a>
-  <a href="https://portfolio-karthik-vikash.vercel.app"><img src="./assets/card-portfolio.svg" width="49%" alt="Portfolio — Personal Website" /></a>
+  <a href="https://vermaenterprises.vercel.app"><img src="./assets/card-verma.svg?v=2" width="49%" alt="Verma Enterprises — Live Client Website" /></a>
+  <a href="https://portfolio-karthik-vikash.vercel.app"><img src="./assets/card-portfolio.svg?v=2" width="49%" alt="Portfolio — Personal Website" /></a>
 </p>
 
 ### Ultron *(In Progress — Not Deployed Yet)*
@@ -128,7 +128,7 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 ## How Everything Connects
 
 <div align="center">
-  <img src="./assets/architecture-topology.svg" width="100%" alt="How my frontends, backends, cloud AI providers, and databases connect" />
+  <img src="./assets/architecture-topology.svg?v=2" width="100%" alt="How my frontends, backends, cloud AI providers, and databases connect" />
 </div>
 
 ---
@@ -136,7 +136,7 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 ## GitHub Activity
 
 <div align="center">
-  <img src="./assets/telemetry-hud.svg" width="100%" alt="GitHub Stats for Karthik-1302" />
+  <img src="./assets/telemetry-hud.svg?v=2" width="100%" alt="GitHub Stats for Karthik-1302" />
 </div>
 
 <br/>
@@ -158,11 +158,12 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 [![Portfolio](https://img.shields.io/badge/Portfolio-karthik--vikash-a78bfa?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1426)](https://portfolio-karthik-vikash.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Karthik--1302-34d399?style=for-the-badge&logo=github&logoColor=0d1426&labelColor=0d1426)](https://github.com/Karthik-1302)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikash_Kumar-38bdf8?style=for-the-badge&logo=linkedin&logoColor=0d1426&labelColor=0d1426)](https://www.linkedin.com/in/vikash-kumar-902baa339/)
-[![Email](https://img.shields.io/badge/Email-karthikvikash02@gmail.com-f472b6?style=for-the-badge&logo=gmail&logoColor=0d1426&labelColor=0d1426)](mailto:karthikvikash02@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Karthik-1302&color=fbbf24&style=for-the-badge&label=VIEWS&labelColor=0d1426)
+[![Instagram](https://img.shields.io/badge/Instagram-karth____1302-f472b6?style=for-the-badge&logo=instagram&logoColor=0d1426&labelColor=0d1426)](https://www.instagram.com/karth__1302/)
+[![Email](https://img.shields.io/badge/Email-karthikvikash02@gmail.com-fbbf24?style=for-the-badge&logo=gmail&logoColor=0d1426&labelColor=0d1426)](mailto:karthikvikash02@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=Karthik-1302&color=a78bfa&style=for-the-badge&label=VIEWS&labelColor=0d1426)
 
 <br/>
 
-<img src="./assets/footer-uplink.svg" width="100%" alt="Karthik Vikash — @Karthik-1302" />
+<img src="./assets/footer-uplink.svg?v=2" width="100%" alt="Karthik Vikash — @Karthik-1302" />
 
 </div>
