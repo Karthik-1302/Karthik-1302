@@ -57,10 +57,10 @@ I learn best by actually building things. Alongside studying core Java and SQL, 
 
 <p align="center">
   <img src="./assets/card-ultron.svg?v=2" width="49%" alt="Ultron — Personal AI Assistant (In Progress, Local Build)" />
-  <a href="https://personal-environment.vercel.app"><img src="./assets/card-command-centre.svg?v=2" width="49%" alt="Command Centre — Live Developer App" /></a>
+  <a href="https://personal-environment.vercel.app"><img src="./assets/card-command-centre.svg?v=3" width="49%" alt="Command Centre — Live Study Tracker & Roadmap" /></a>
   <br/>
   <a href="https://vermaenterprises.vercel.app"><img src="./assets/card-verma.svg?v=2" width="49%" alt="Verma Enterprises — Live Client Website" /></a>
-  <a href="https://portfolio-karthik-vikash.vercel.app"><img src="./assets/card-portfolio.svg?v=2" width="49%" alt="Portfolio — Personal Website" /></a>
+  <a href="https://portfolio-karthik-vikash.vercel.app"><img src="./assets/card-portfolio.svg?v=3" width="49%" alt="Portfolio — Personal Website" /></a>
 </p>
 
 ### Ultron *(In Progress — Not Deployed Yet)*
@@ -83,9 +83,9 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 
 | Project | What it does | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Command Centre** | Personal developer workspace with a 10-month roadmap, DSA practice tracker, dynamic 2FA passcodes, and an AI study mentor | Java 21 · Spring Boot 3.3 · Spring Security · PostgreSQL · React 18 · Docker | [personal-environment.vercel.app](https://personal-environment.vercel.app) |
+| **Command Centre** | Study tracker, 10-month roadmap (6 stages, 51 topics), DSA log, Focus timer, weekly reviews, Study Assistant (`Ctrl+M`), Quick-Pad (`Ctrl+K`), and 3-step Resend email login with HMAC-signed cookies | React 18 · Vite · Tailwind CSS · Recharts · Vercel Serverless · Resend · `localStorage` | [personal-environment.vercel.app](https://personal-environment.vercel.app) |
 | **Verma Enterprises** | Live Digital Seva & printing portal with order tracking, Shaadi card catalog, PDFKit invoices, 7-digit OTP auth, and 8+ browser PDF/image tools | Express 5 · MongoDB · Cloudinary · Resend · JavaScript | [vermaenterprises.vercel.app](https://vermaenterprises.vercel.app) |
-| **Portfolio** | Personal site with an in-page API tester that hits my live Spring Boot endpoints on Render | HTML5 · CSS3 · ES6+ | [portfolio-karthik-vikash.vercel.app](https://portfolio-karthik-vikash.vercel.app) |
+| **Portfolio** | Personal site showcasing my projects, learning roadmap, work experience, interactive shell, and ATS-ready PDF resume | HTML5 · CSS3 · ES6+ | [portfolio-karthik-vikash.vercel.app](https://portfolio-karthik-vikash.vercel.app) |
 
 ---
 
@@ -95,8 +95,8 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 
 **Backend & Databases**
 
-![Java](https://img.shields.io/badge/Java_21-fbbf24?style=for-the-badge&logo=openjdk&logoColor=0d1426)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-34d399?style=for-the-badge&logo=springboot&logoColor=0d1426)
+![Java](https://img.shields.io/badge/Java-fbbf24?style=for-the-badge&logo=openjdk&logoColor=0d1426)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-34d399?style=for-the-badge&logo=springboot&logoColor=0d1426)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-38bdf8?style=for-the-badge&logo=postgresql&logoColor=0d1426)
 ![Node.js](https://img.shields.io/badge/Node.js-34d399?style=for-the-badge&logo=nodedotjs&logoColor=0d1426)
 ![Express](https://img.shields.io/badge/Express_5-a78bfa?style=for-the-badge&logo=express&logoColor=0d1426)
@@ -107,18 +107,18 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-38bdf8?style=for-the-badge&logo=typescript&logoColor=0d1426)
 ![JavaScript](https://img.shields.io/badge/JavaScript-fbbf24?style=for-the-badge&logo=javascript&logoColor=0d1426)
-![React](https://img.shields.io/badge/React-67e8f9?style=for-the-badge&logo=react&logoColor=0d1426)
+![React](https://img.shields.io/badge/React_18/19-67e8f9?style=for-the-badge&logo=react&logoColor=0d1426)
 ![Next.js](https://img.shields.io/badge/Next.js_16-a78bfa?style=for-the-badge&logo=nextdotjs&logoColor=0d1426)
+![Vite](https://img.shields.io/badge/Vite-fbbf24?style=for-the-badge&logo=vite&logoColor=0d1426)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=0d1426)
 ![HTML5](https://img.shields.io/badge/HTML5-f472b6?style=for-the-badge&logo=html5&logoColor=0d1426)
 ![CSS3](https://img.shields.io/badge/CSS3-60a5fa?style=for-the-badge&logo=css3&logoColor=0d1426)
 
 **Tools & Cloud**
 
-![Docker](https://img.shields.io/badge/Docker-38bdf8?style=for-the-badge&logo=docker&logoColor=0d1426)
-![Git](https://img.shields.io/badge/Git-f472b6?style=for-the-badge&logo=git&logoColor=0d1426)
 ![Vercel](https://img.shields.io/badge/Vercel-a78bfa?style=for-the-badge&logo=vercel&logoColor=0d1426)
-![Render](https://img.shields.io/badge/Render-34d399?style=for-the-badge&logo=render&logoColor=0d1426)
+![Resend](https://img.shields.io/badge/Resend-34d399?style=for-the-badge&logo=resend&logoColor=0d1426)
+![Git](https://img.shields.io/badge/Git-f472b6?style=for-the-badge&logo=git&logoColor=0d1426)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-60a5fa?style=for-the-badge&logo=cloudinary&logoColor=0d1426)
 ![Python](https://img.shields.io/badge/Python_(Next)-fbbf24?style=for-the-badge&logo=python&logoColor=0d1426)
 
@@ -129,7 +129,7 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 ## How Everything Connects
 
 <div align="center">
-  <img src="./assets/architecture-topology.svg?v=2" width="100%" alt="How my frontends, backends, cloud AI providers, and databases connect" />
+  <img src="./assets/architecture-topology.svg?v=3" width="100%" alt="How my frontends, serverless auth, backends, cloud AI providers, and storage connect" />
 </div>
 
 ---
