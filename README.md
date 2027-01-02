@@ -111,8 +111,7 @@ For the AI layer, it routes across a **7-provider cloud fallback chain** with pe
 ![Next.js](https://img.shields.io/badge/Next.js_16-a78bfa?style=for-the-badge&logo=nextdotjs&logoColor=0d1426)
 ![Vite](https://img.shields.io/badge/Vite-fbbf24?style=for-the-badge&logo=vite&logoColor=0d1426)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=0d1426)
-![HTML5](https://img.shields.io/badge/HTML5-f472b6?style=for-the-badge&logo=html5&logoColor=0d1426)
-![CSS3](https://img.shields.io/badge/CSS3-60a5fa?style=for-the-badge&logo=css3&logoColor=0d1426)
+![HTML5 & CSS3](https://img.shields.io/badge/HTML5_%26_CSS3-f472b6?style=for-the-badge&logo=html5&logoColor=0d1426)
 
 **Tools & Cloud**
 
